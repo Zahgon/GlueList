@@ -61,3 +61,7 @@ atlassian-ide-plugin.xml
 com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
